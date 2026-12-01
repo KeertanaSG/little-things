@@ -1,0 +1,1090 @@
+[
+  {
+    "model": "qwen3:4b-instruct",
+    "samples": 40,
+    "validity_rate": 1.0,
+    "category_precision": 1.0,
+    "category_recall": 0.909,
+    "category_f1": 0.952,
+    "field_accuracy": 0.896,
+    "hallucination_rate": 0.0,
+    "mean_completeness": 0.908,
+    "latency_p50_s": 9.268,
+    "latency_p95_s": 17.359,
+    "mean_prompt_tokens": 464,
+    "mean_completion_tokens": 218,
+    "mean_llm_calls": 1,
+    "model_memory_gb": 3.86,
+    "pipeline_peak_rss_mb": 54,
+    "mean_cpu_percent": 10.7,
+    "tiers": {
+      "1": 40
+    },
+    "rows": [
+      {
+        "id": "r01",
+        "valid": true,
+        "expected_categories": [
+          "restaurant"
+        ],
+        "categories": [
+          "restaurant"
+        ],
+        "field_scores": {
+          "restaurant.name": 1.0,
+          "restaurant.city": 1.0,
+          "restaurant.neighbourhood": 1.0,
+          "restaurant.dishes": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 2,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 8.957,
+        "llm_calls": 1,
+        "prompt_tokens": 498,
+        "completion_tokens": 174,
+        "peak_rss": 52609024,
+        "model_mem": 3856589127,
+        "cpu_mean": 9.2,
+        "warnings": []
+      },
+      {
+        "id": "r01",
+        "valid": true,
+        "expected_categories": [
+          "restaurant"
+        ],
+        "categories": [
+          "restaurant"
+        ],
+        "field_scores": {
+          "restaurant.name": 1.0,
+          "restaurant.city": 1.0,
+          "restaurant.neighbourhood": 1.0,
+          "restaurant.dishes": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 2,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 8.354,
+        "llm_calls": 1,
+        "prompt_tokens": 498,
+        "completion_tokens": 174,
+        "peak_rss": 53067776,
+        "model_mem": 3856589127,
+        "cpu_mean": 12.1,
+        "warnings": []
+      },
+      {
+        "id": "r02",
+        "valid": true,
+        "expected_categories": [
+          "restaurant"
+        ],
+        "categories": [
+          "restaurant"
+        ],
+        "field_scores": {
+          "restaurant.name": 1.0,
+          "restaurant.city": 1.0,
+          "restaurant.address": 1.0,
+          "restaurant.dishes": 1.0,
+          "restaurant.price_hint": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 0,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 9.268,
+        "llm_calls": 1,
+        "prompt_tokens": 507,
+        "completion_tokens": 169,
+        "peak_rss": 53133312,
+        "model_mem": 3856589127,
+        "cpu_mean": 24.4,
+        "warnings": []
+      },
+      {
+        "id": "r02",
+        "valid": true,
+        "expected_categories": [
+          "restaurant"
+        ],
+        "categories": [
+          "restaurant"
+        ],
+        "field_scores": {
+          "restaurant.name": 1.0,
+          "restaurant.city": 1.0,
+          "restaurant.address": 1.0,
+          "restaurant.dishes": 1.0,
+          "restaurant.price_hint": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 0,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 8.831,
+        "llm_calls": 1,
+        "prompt_tokens": 507,
+        "completion_tokens": 169,
+        "peak_rss": 53231616,
+        "model_mem": 3856589127,
+        "cpu_mean": 19.2,
+        "warnings": []
+      },
+      {
+        "id": "r03",
+        "valid": true,
+        "expected_categories": [
+          "restaurant"
+        ],
+        "categories": [
+          "restaurant"
+        ],
+        "field_scores": {
+          "restaurant.name": 1.0,
+          "restaurant.neighbourhood": 0.0,
+          "restaurant.dishes": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 2,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 8.945,
+        "llm_calls": 1,
+        "prompt_tokens": 496,
+        "completion_tokens": 166,
+        "peak_rss": 53280768,
+        "model_mem": 3856589127,
+        "cpu_mean": 29.2,
+        "warnings": []
+      },
+      {
+        "id": "r03",
+        "valid": true,
+        "expected_categories": [
+          "restaurant"
+        ],
+        "categories": [
+          "restaurant"
+        ],
+        "field_scores": {
+          "restaurant.name": 1.0,
+          "restaurant.neighbourhood": 0.0,
+          "restaurant.dishes": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 2,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 8.688,
+        "llm_calls": 1,
+        "prompt_tokens": 496,
+        "completion_tokens": 166,
+        "peak_rss": 53313536,
+        "model_mem": 3856589127,
+        "cpu_mean": 15.3,
+        "warnings": []
+      },
+      {
+        "id": "r04",
+        "valid": true,
+        "expected_categories": [
+          "restaurant"
+        ],
+        "categories": [
+          "restaurant"
+        ],
+        "field_scores": {
+          "restaurant.dishes": 0.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 3,
+        "completeness": 0.0,
+        "tier": 1,
+        "latency_s": 6.255,
+        "llm_calls": 1,
+        "prompt_tokens": 477,
+        "completion_tokens": 123,
+        "peak_rss": 53329920,
+        "model_mem": 3856589127,
+        "cpu_mean": 10.4,
+        "warnings": []
+      },
+      {
+        "id": "r04",
+        "valid": true,
+        "expected_categories": [
+          "restaurant"
+        ],
+        "categories": [
+          "restaurant"
+        ],
+        "field_scores": {
+          "restaurant.dishes": 0.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 3,
+        "completeness": 0.0,
+        "tier": 1,
+        "latency_s": 5.874,
+        "llm_calls": 1,
+        "prompt_tokens": 477,
+        "completion_tokens": 123,
+        "peak_rss": 53379072,
+        "model_mem": 3856589127,
+        "cpu_mean": 13.3,
+        "warnings": []
+      },
+      {
+        "id": "r05",
+        "valid": true,
+        "expected_categories": [
+          "restaurant"
+        ],
+        "categories": [
+          "restaurant"
+        ],
+        "field_scores": {
+          "restaurant.name": 1.0,
+          "restaurant.city": 1.0,
+          "restaurant.cuisine": 0.0,
+          "restaurant.dishes": 1.0,
+          "restaurant.price_hint": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 1,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 9.736,
+        "llm_calls": 1,
+        "prompt_tokens": 501,
+        "completion_tokens": 191,
+        "peak_rss": 53379072,
+        "model_mem": 3856589127,
+        "cpu_mean": 8.4,
+        "warnings": []
+      },
+      {
+        "id": "r05",
+        "valid": true,
+        "expected_categories": [
+          "restaurant"
+        ],
+        "categories": [
+          "restaurant"
+        ],
+        "field_scores": {
+          "restaurant.name": 1.0,
+          "restaurant.city": 1.0,
+          "restaurant.cuisine": 0.0,
+          "restaurant.dishes": 1.0,
+          "restaurant.price_hint": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 1,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 9.121,
+        "llm_calls": 1,
+        "prompt_tokens": 501,
+        "completion_tokens": 191,
+        "peak_rss": 53444608,
+        "model_mem": 3856589127,
+        "cpu_mean": 12.3,
+        "warnings": []
+      },
+      {
+        "id": "e01",
+        "valid": true,
+        "expected_categories": [
+          "experience"
+        ],
+        "categories": [
+          "experience"
+        ],
+        "field_scores": {
+          "experience.name": 1.0,
+          "experience.city": 1.0,
+          "experience.activity_type": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 2,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 6.743,
+        "llm_calls": 1,
+        "prompt_tokens": 437,
+        "completion_tokens": 131,
+        "peak_rss": 53510144,
+        "model_mem": 3856589127,
+        "cpu_mean": 10.2,
+        "warnings": []
+      },
+      {
+        "id": "e01",
+        "valid": true,
+        "expected_categories": [
+          "experience"
+        ],
+        "categories": [
+          "experience"
+        ],
+        "field_scores": {
+          "experience.name": 1.0,
+          "experience.city": 1.0,
+          "experience.activity_type": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 2,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 6.373,
+        "llm_calls": 1,
+        "prompt_tokens": 437,
+        "completion_tokens": 131,
+        "peak_rss": 53526528,
+        "model_mem": 3856589127,
+        "cpu_mean": 12.0,
+        "warnings": []
+      },
+      {
+        "id": "e02",
+        "valid": true,
+        "expected_categories": [
+          "experience"
+        ],
+        "categories": [
+          "experience"
+        ],
+        "field_scores": {
+          "experience.name": 1.0,
+          "experience.city": 1.0,
+          "experience.activity_type": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 1,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 8.781,
+        "llm_calls": 1,
+        "prompt_tokens": 437,
+        "completion_tokens": 169,
+        "peak_rss": 53559296,
+        "model_mem": 3856589127,
+        "cpu_mean": 9.0,
+        "warnings": []
+      },
+      {
+        "id": "e02",
+        "valid": true,
+        "expected_categories": [
+          "experience"
+        ],
+        "categories": [
+          "experience"
+        ],
+        "field_scores": {
+          "experience.name": 1.0,
+          "experience.city": 1.0,
+          "experience.activity_type": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 1,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 8.621,
+        "llm_calls": 1,
+        "prompt_tokens": 437,
+        "completion_tokens": 169,
+        "peak_rss": 53575680,
+        "model_mem": 3856589127,
+        "cpu_mean": 11.4,
+        "warnings": []
+      },
+      {
+        "id": "e03",
+        "valid": true,
+        "expected_categories": [
+          "experience"
+        ],
+        "categories": [
+          "experience"
+        ],
+        "field_scores": {
+          "experience.city": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 2,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 9.114,
+        "llm_calls": 1,
+        "prompt_tokens": 440,
+        "completion_tokens": 173,
+        "peak_rss": 53575680,
+        "model_mem": 3856589127,
+        "cpu_mean": 6.6,
+        "warnings": []
+      },
+      {
+        "id": "e03",
+        "valid": true,
+        "expected_categories": [
+          "experience"
+        ],
+        "categories": [
+          "experience"
+        ],
+        "field_scores": {
+          "experience.city": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 2,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 8.591,
+        "llm_calls": 1,
+        "prompt_tokens": 440,
+        "completion_tokens": 173,
+        "peak_rss": 53575680,
+        "model_mem": 3856589127,
+        "cpu_mean": 12.3,
+        "warnings": []
+      },
+      {
+        "id": "e04",
+        "valid": true,
+        "expected_categories": [
+          "experience"
+        ],
+        "categories": [
+          "experience"
+        ],
+        "field_scores": {
+          "experience.name": 1.0,
+          "experience.city": 1.0,
+          "experience.activity_type": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 1,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 8.288,
+        "llm_calls": 1,
+        "prompt_tokens": 437,
+        "completion_tokens": 160,
+        "peak_rss": 53592064,
+        "model_mem": 3856589127,
+        "cpu_mean": 7.4,
+        "warnings": []
+      },
+      {
+        "id": "e04",
+        "valid": true,
+        "expected_categories": [
+          "experience"
+        ],
+        "categories": [
+          "experience"
+        ],
+        "field_scores": {
+          "experience.name": 1.0,
+          "experience.city": 1.0,
+          "experience.activity_type": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 1,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 8.06,
+        "llm_calls": 1,
+        "prompt_tokens": 437,
+        "completion_tokens": 160,
+        "peak_rss": 53592064,
+        "model_mem": 3856589127,
+        "cpu_mean": 8.8,
+        "warnings": []
+      },
+      {
+        "id": "e05",
+        "valid": true,
+        "expected_categories": [
+          "experience"
+        ],
+        "categories": [
+          "experience"
+        ],
+        "field_scores": {
+          "experience.name": 1.0,
+          "experience.city": 1.0,
+          "experience.activity_type": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 2,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 8.449,
+        "llm_calls": 1,
+        "prompt_tokens": 592,
+        "completion_tokens": 158,
+        "peak_rss": 53608448,
+        "model_mem": 3856589127,
+        "cpu_mean": 10.5,
+        "warnings": []
+      },
+      {
+        "id": "e05",
+        "valid": true,
+        "expected_categories": [
+          "experience"
+        ],
+        "categories": [
+          "experience"
+        ],
+        "field_scores": {
+          "experience.name": 1.0,
+          "experience.city": 1.0,
+          "experience.activity_type": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 2,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 7.95,
+        "llm_calls": 1,
+        "prompt_tokens": 592,
+        "completion_tokens": 158,
+        "peak_rss": 53608448,
+        "model_mem": 3856589127,
+        "cpu_mean": 8.4,
+        "warnings": []
+      },
+      {
+        "id": "f01",
+        "valid": true,
+        "expected_categories": [
+          "fitness"
+        ],
+        "categories": [
+          "fitness"
+        ],
+        "field_scores": {
+          "fitness.target_muscles": 1.0,
+          "fitness.exercises": 1.0,
+          "fitness.equipment": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 0,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 14.301,
+        "llm_calls": 1,
+        "prompt_tokens": 472,
+        "completion_tokens": 280,
+        "peak_rss": 53608448,
+        "model_mem": 3856589127,
+        "cpu_mean": 11.0,
+        "warnings": []
+      },
+      {
+        "id": "f01",
+        "valid": true,
+        "expected_categories": [
+          "fitness"
+        ],
+        "categories": [
+          "fitness"
+        ],
+        "field_scores": {
+          "fitness.target_muscles": 1.0,
+          "fitness.exercises": 1.0,
+          "fitness.equipment": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 0,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 13.987,
+        "llm_calls": 1,
+        "prompt_tokens": 472,
+        "completion_tokens": 280,
+        "peak_rss": 53608448,
+        "model_mem": 3856589127,
+        "cpu_mean": 10.3,
+        "warnings": []
+      },
+      {
+        "id": "f02",
+        "valid": true,
+        "expected_categories": [
+          "fitness"
+        ],
+        "categories": [
+          "fitness"
+        ],
+        "field_scores": {
+          "fitness.exercises": 1.0,
+          "fitness.difficulty": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 0,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 13.659,
+        "llm_calls": 1,
+        "prompt_tokens": 453,
+        "completion_tokens": 263,
+        "peak_rss": 53608448,
+        "model_mem": 3856589127,
+        "cpu_mean": 9.3,
+        "warnings": [
+          "ungrounded:fitness.equipment item 'none' removed"
+        ]
+      },
+      {
+        "id": "f02",
+        "valid": true,
+        "expected_categories": [
+          "fitness"
+        ],
+        "categories": [
+          "fitness"
+        ],
+        "field_scores": {
+          "fitness.exercises": 1.0,
+          "fitness.difficulty": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 0,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 13.497,
+        "llm_calls": 1,
+        "prompt_tokens": 453,
+        "completion_tokens": 263,
+        "peak_rss": 53624832,
+        "model_mem": 3856589127,
+        "cpu_mean": 7.7,
+        "warnings": [
+          "ungrounded:fitness.equipment item 'none' removed"
+        ]
+      },
+      {
+        "id": "f03",
+        "valid": true,
+        "expected_categories": [
+          "fitness"
+        ],
+        "categories": [
+          "fitness"
+        ],
+        "field_scores": {
+          "fitness.exercises": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 0,
+        "completeness": 0.5,
+        "tier": 1,
+        "latency_s": 12.968,
+        "llm_calls": 1,
+        "prompt_tokens": 445,
+        "completion_tokens": 248,
+        "peak_rss": 53641216,
+        "model_mem": 3856589127,
+        "cpu_mean": 7.2,
+        "warnings": []
+      },
+      {
+        "id": "f03",
+        "valid": true,
+        "expected_categories": [
+          "fitness"
+        ],
+        "categories": [
+          "fitness"
+        ],
+        "field_scores": {
+          "fitness.exercises": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 0,
+        "completeness": 0.5,
+        "tier": 1,
+        "latency_s": 12.36,
+        "llm_calls": 1,
+        "prompt_tokens": 445,
+        "completion_tokens": 248,
+        "peak_rss": 53657600,
+        "model_mem": 3856589127,
+        "cpu_mean": 11.0,
+        "warnings": []
+      },
+      {
+        "id": "f04",
+        "valid": true,
+        "expected_categories": [
+          "fitness"
+        ],
+        "categories": [
+          "fitness"
+        ],
+        "field_scores": {
+          "fitness.exercises": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 0,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 15.265,
+        "llm_calls": 1,
+        "prompt_tokens": 450,
+        "completion_tokens": 290,
+        "peak_rss": 53673984,
+        "model_mem": 3856589127,
+        "cpu_mean": 7.3,
+        "warnings": []
+      },
+      {
+        "id": "f04",
+        "valid": true,
+        "expected_categories": [
+          "fitness"
+        ],
+        "categories": [
+          "fitness"
+        ],
+        "field_scores": {
+          "fitness.exercises": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 0,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 15.006,
+        "llm_calls": 1,
+        "prompt_tokens": 450,
+        "completion_tokens": 290,
+        "peak_rss": 53706752,
+        "model_mem": 3856589127,
+        "cpu_mean": 8.5,
+        "warnings": []
+      },
+      {
+        "id": "f05",
+        "valid": true,
+        "expected_categories": [
+          "fitness"
+        ],
+        "categories": [
+          "fitness"
+        ],
+        "field_scores": {
+          "fitness.exercises": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 0,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 14.03,
+        "llm_calls": 1,
+        "prompt_tokens": 448,
+        "completion_tokens": 268,
+        "peak_rss": 53706752,
+        "model_mem": 3856589127,
+        "cpu_mean": 8.0,
+        "warnings": []
+      },
+      {
+        "id": "f05",
+        "valid": true,
+        "expected_categories": [
+          "fitness"
+        ],
+        "categories": [
+          "fitness"
+        ],
+        "field_scores": {
+          "fitness.exercises": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 0,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 13.935,
+        "llm_calls": 1,
+        "prompt_tokens": 448,
+        "completion_tokens": 268,
+        "peak_rss": 53723136,
+        "model_mem": 3856589127,
+        "cpu_mean": 8.1,
+        "warnings": []
+      },
+      {
+        "id": "c01",
+        "valid": true,
+        "expected_categories": [
+          "recipe"
+        ],
+        "categories": [
+          "recipe"
+        ],
+        "field_scores": {
+          "recipe.ingredients": 1.0,
+          "recipe.servings": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 0,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 17.359,
+        "llm_calls": 1,
+        "prompt_tokens": 468,
+        "completion_tokens": 330,
+        "peak_rss": 53755904,
+        "model_mem": 3856589127,
+        "cpu_mean": 7.6,
+        "warnings": []
+      },
+      {
+        "id": "c01",
+        "valid": true,
+        "expected_categories": [
+          "recipe"
+        ],
+        "categories": [
+          "recipe"
+        ],
+        "field_scores": {
+          "recipe.ingredients": 1.0,
+          "recipe.servings": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 0,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 16.821,
+        "llm_calls": 1,
+        "prompt_tokens": 468,
+        "completion_tokens": 330,
+        "peak_rss": 53788672,
+        "model_mem": 3856589127,
+        "cpu_mean": 11.1,
+        "warnings": []
+      },
+      {
+        "id": "c02",
+        "valid": true,
+        "expected_categories": [
+          "recipe"
+        ],
+        "categories": [
+          "recipe"
+        ],
+        "field_scores": {
+          "recipe.ingredients": 1.0,
+          "recipe.cook_time_minutes": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 1,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 13.522,
+        "llm_calls": 1,
+        "prompt_tokens": 433,
+        "completion_tokens": 258,
+        "peak_rss": 53805056,
+        "model_mem": 3856589127,
+        "cpu_mean": 7.8,
+        "warnings": []
+      },
+      {
+        "id": "c02",
+        "valid": true,
+        "expected_categories": [
+          "recipe"
+        ],
+        "categories": [
+          "recipe"
+        ],
+        "field_scores": {
+          "recipe.ingredients": 1.0,
+          "recipe.cook_time_minutes": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 1,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 13.401,
+        "llm_calls": 1,
+        "prompt_tokens": 433,
+        "completion_tokens": 258,
+        "peak_rss": 53837824,
+        "model_mem": 3856589127,
+        "cpu_mean": 8.0,
+        "warnings": []
+      },
+      {
+        "id": "c03",
+        "valid": true,
+        "expected_categories": [
+          "fitness",
+          "recipe"
+        ],
+        "categories": [
+          "recipe"
+        ],
+        "field_scores": {
+          "recipe.ingredients": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 0,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 19.069,
+        "llm_calls": 1,
+        "prompt_tokens": 437,
+        "completion_tokens": 365,
+        "peak_rss": 53886976,
+        "model_mem": 3856589127,
+        "cpu_mean": 7.0,
+        "warnings": []
+      },
+      {
+        "id": "c03",
+        "valid": true,
+        "expected_categories": [
+          "fitness",
+          "recipe"
+        ],
+        "categories": [
+          "recipe"
+        ],
+        "field_scores": {
+          "recipe.ingredients": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 0,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 18.353,
+        "llm_calls": 1,
+        "prompt_tokens": 437,
+        "completion_tokens": 365,
+        "peak_rss": 53886976,
+        "model_mem": 3856589127,
+        "cpu_mean": 10.1,
+        "warnings": []
+      },
+      {
+        "id": "c04",
+        "valid": true,
+        "expected_categories": [
+          "recipe"
+        ],
+        "categories": [
+          "recipe"
+        ],
+        "field_scores": {
+          "recipe.ingredients": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 3,
+        "completeness": 0.667,
+        "tier": 1,
+        "latency_s": 7.315,
+        "llm_calls": 1,
+        "prompt_tokens": 407,
+        "completion_tokens": 138,
+        "peak_rss": 53886976,
+        "model_mem": 3856589127,
+        "cpu_mean": 8.1,
+        "warnings": []
+      },
+      {
+        "id": "c04",
+        "valid": true,
+        "expected_categories": [
+          "recipe"
+        ],
+        "categories": [
+          "recipe"
+        ],
+        "field_scores": {
+          "recipe.ingredients": 1.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 3,
+        "completeness": 0.667,
+        "tier": 1,
+        "latency_s": 7.171,
+        "llm_calls": 1,
+        "prompt_tokens": 407,
+        "completion_tokens": 138,
+        "peak_rss": 53886976,
+        "model_mem": 3856589127,
+        "cpu_mean": 8.1,
+        "warnings": []
+      },
+      {
+        "id": "c05",
+        "valid": true,
+        "expected_categories": [
+          "recipe",
+          "restaurant"
+        ],
+        "categories": [
+          "recipe"
+        ],
+        "field_scores": {
+          "recipe.ingredients": 1.0,
+          "restaurant.name": 0.0,
+          "restaurant.city": 0.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 1,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 15.713,
+        "llm_calls": 1,
+        "prompt_tokens": 438,
+        "completion_tokens": 303,
+        "peak_rss": 53886976,
+        "model_mem": 3856589127,
+        "cpu_mean": 9.3,
+        "warnings": []
+      },
+      {
+        "id": "c05",
+        "valid": true,
+        "expected_categories": [
+          "recipe",
+          "restaurant"
+        ],
+        "categories": [
+          "recipe"
+        ],
+        "field_scores": {
+          "recipe.ingredients": 1.0,
+          "restaurant.name": 0.0,
+          "restaurant.city": 0.0
+        },
+        "hallucinated_fields": [],
+        "null_fields_checked": 1,
+        "completeness": 1.0,
+        "tier": 1,
+        "latency_s": 15.208,
+        "llm_calls": 1,
+        "prompt_tokens": 438,
+        "completion_tokens": 303,
+        "peak_rss": 53886976,
+        "model_mem": 3856589127,
+        "cpu_mean": 10.3,
+        "warnings": []
+      }
+    ]
+  }
+]
